@@ -7,7 +7,7 @@ open Lean Meta Elab Tactic
 namespace Game
 
 @[inherit_doc Lean.Parser.Tactic.constructor]
-macro (name := constructor) "constructor" : tactic =>
+macro (name := constructor) (priority := high) "constructor" : tactic =>
   `(tactic| fconstructor)
 
 extend_docs Game.constructor after "The variant used in the ReintroductionToProofs game is called
